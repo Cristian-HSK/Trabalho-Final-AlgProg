@@ -11,7 +11,6 @@ void DesenhaMenu(int selecionada) // Função que desenha as 4 frases e a frase 
     int i, x, y = 100;
 
     char opcoes[OPCOES][20] = {"Novo Jogo", "Carregar Jogo", "Opcoes", "Sair"}, stringFormatada[22];
-    ;
 
     for (i = 0; i <= 3; i++)
     {
